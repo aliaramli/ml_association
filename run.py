@@ -76,7 +76,7 @@ def main() -> None:
 	)
 	parser.add_argument(
 		"--input",
-		default="FY2026 Members Skill Set Evaluation_Ver1.0.xlsx",
+		default="Members Skills.xlsx",
 		help="Excel file path",
 	)
 	parser.add_argument(
